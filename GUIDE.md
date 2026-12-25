@@ -20,6 +20,10 @@ The guide queries GitHub's public REST API on your behalf. A network connection 
 - guide.html presents the results and searches downloaded file paths in the browser.
 - test_repo_guide.py uses mocked responses to verify input, documentation boundaries, and issue filtering.
 
+## Credits
+
+Project maintained by [neeraj181-dot](https://github.com/neeraj181-dot), with implementation assistance from Ultron (ChatGPT). The original tutorial is credited below.
+
 ## Attribution
 
 Adaptation of the Chat with GitHub example in Shubhamsaboo/awesome-llm-apps, commit 4bf51ab704fb2c5b3803cd5191b30d7dcdb51dc2, advanced_llm_apps/chat_with_X_tutorials/chat_with_github. The original chat_github.py, requirements.txt and LICENSE are retained unchanged, and the original README is preserved byte-for-byte as UPSTREAM_README.md. New guide files implement repository discovery, source links, documented setup and issue browsing independently. Original source is Apache-2.0; retain LICENSE and upstream attribution when redistributing. The original chatbot is historical and requires its own dependencies and credentials. Do not put real API credentials in source.
