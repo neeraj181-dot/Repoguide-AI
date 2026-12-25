@@ -2,6 +2,10 @@
 
 A lightweight public GitHub repository explorer to help first-time contributors understand a codebase. The new deterministic guide complements the historical AI chatbot; it does not call an LLM or require a token.
 
+## Preview
+
+![RepoGuide AI homepage](docs/repoguide-preview.png)
+
 ## Run locally
 
 Python 3.9 or newer. No third-party packages are required for the new guide.
